@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BOSS 15M Trend App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+<h1>BOSS 15M TREND DASHBOARD</h1>
+
+<div class="card">
+<h2>Market Status (15 Min)</h2>
+<p id="trend">Loading...</p>
+<p id="strength"></p>
+</div>
+
+<div class="card">
+<h2>Tomorrow Bias</h2>
+<p id="bias"></p>
+<p id="probability"></p>
+<p id="range"></p>
+</div>
+
+<div class="card">
+<h2>Trade Setup</h2>
+<p id="entry"></p>
+<p id="sl"></p>
+<p id="target"></p>
+<p id="rr"></p>
+</div>
+
+<button onclick="analyzeMarket()">Analyze Market</button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

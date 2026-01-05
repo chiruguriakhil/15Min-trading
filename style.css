@@ -1,0 +1,35 @@
+
+body {
+margin:0;
+font-family:Arial, sans-serif;
+background:#0f172a;
+color:#fff;
+}
+
+.app {
+padding:15px;
+}
+
+h1 {
+text-align:center;
+color:#38bdf8;
+}
+
+.card {
+background:#020617;
+padding:15px;
+margin-bottom:15px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.5);
+}
+
+button {
+width:100%;
+padding:12px;
+font-size:18px;
+border:none;
+border-radius:10px;
+background:#22c55e;
+color:#000;
+font-weight:bold;
+}
